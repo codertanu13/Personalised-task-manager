@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="user-profile" id="userProfile" style="display: none;">
+            <div class="profile-info">
+                <img id="userPhoto" src="" alt="Profile Photo">
+                <span id="userName">User</span>
+            </div>
+            <button id="logoutBtn" class="logout-btn">Logout</button>
+        </div>
+        <h1>My Task Manager</h1>
+        <div class="task-input">
+            <input type="text" id="taskName" placeholder="Enter task name">
+            <select id="taskPriority">
+                <option value="" disabled selected hidden>Priority</option>
+                <option value="High">High</option>
+                <option value="Medium">Medium</option>
+                <option value="Low">Low</option>
+            </select>
+            <select id="taskStatus">
+                <option value="" disabled selected hidden>Task Status</option>
+                <option value="false">Pending</option>
+                <option value="true">Completed</option>
+            </select>
+            <button id="addTaskBtn">Add Task</button>
+        </div>
+        
+        <h2>Tasks</h2>
+        <ul id="taskList"></ul>
+
+        <h2>Analytics</h2>
+        <div class="analytics">
+            <p>Total Tasks: <span id="totalTasks">0</span></p>
+            <p>Completed: <span id="completedTasks">0</span></p>
+            <p>Pending: <span id="pendingTasks">0</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
